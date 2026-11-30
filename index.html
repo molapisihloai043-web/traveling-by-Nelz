@@ -283,6 +283,28 @@
   @media (max-width:760px){
     section{ padding:72px 0; }
   }
+
+   /* ===== FLYING PLANE ===== */
+#flight-layer{
+  position:absolute; left:0; top:0; width:100%; height:0;
+  pointer-events:none;
+  z-index:40;               /* above page content, below the fixed nav (50) */
+  overflow:visible;
+}
+#flight-trail{
+  fill:none;
+  stroke:var(--gold);
+  stroke-width:3;
+  stroke-linecap:round;
+  stroke-dasharray:1 13;
+  opacity:.9;
+}
+#flight-plane{
+  filter:drop-shadow(0 12px 10px rgba(0,0,0,.35));
+}
+@media (prefers-reduced-motion: reduce){
+  #flight-layer{display:none;}
+}
 </style>
 </head>
 <body>
